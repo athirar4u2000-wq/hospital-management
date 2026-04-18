@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediCare | Hospital Management</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-color: #007bff;
+            --secondary-color: #6c757d;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .hero-section {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .footer {
+            background: #212529;
+            color: white;
+            padding: 20px 0;
+        }
+
+        .section-padding {
+            padding: 80px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">MEDICARE-PRO</a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HOME / HERO -->
+<section id="home" class="hero-section">
+    <div class="container">
+        <h1 class="display-3 fw-bold mb-4">Modern Healthcare Management</h1>
+        <p class="lead mb-5">
+            Streamline patient care, appointments, and medical records with our integrated cloud solution.
+        </p>
+        <button class="btn btn-primary btn-lg px-5 py-3 rounded-pill fw-bold" onclick="goToPage()">
+            Get Started
+        </button>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="section-padding bg-light">
+    <div class="container text-center">
+        <h2 class="fw-bold mb-4">Contact Us</h2>
+        <p class="mb-5">We’re here to help you 24/7</p>
+
+        <div class="row">
+            <div class="col-md-4">
+                <h5>📍 Address</h5>
+                <p>MediCare Hospital,<br> Kochi, Kerala, India</p>
+            </div>
+
+            <div class="col-md-4">
+                <h5>📞 Phone</h5>
+                <p>+91 98765 43210</p>
+            </div>
+
+            <div class="col-md-4">
+                <h5>✉ Email</h5>
+                <p>support@medicarepro.com</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer text-center">
+    <div class="container">
+        <p class="mb-0">
+            © 2026 MediCare-Pro | All Rights Reserved
+        </p>
+    </div>
+</footer>
+
+<script>
+function goToPage() {
+    window.location.href = "medicare-pro.html";
+}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
